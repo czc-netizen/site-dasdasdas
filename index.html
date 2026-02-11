@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dasdasdas - Lezzetli Yemekler</title>
+  <meta name="description" content="Taze malzemeler, özel tarifler, unutulmaz lezzetler">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏢</text></svg>">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+      line-height: 1.6; color: #333;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    .header { 
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+      color: white; padding: 100px 0; text-align: center; position: relative; overflow: hidden;
+    }
+    .header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.1); }
+    .header-content { position: relative; z-index: 1; }
+    .header h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 1rem; font-weight: 700; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+    .header p { font-size: clamp(1rem, 3vw, 1.3rem); opacity: 0.95; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .btn { display: inline-block; padding: 15px 30px; background: rgba(255,255,255,0.2); color: white; text-decoration: none; border-radius: 50px; margin: 10px; font-weight: 600; backdrop-filter: blur(10px); border: 2px solid rgba(255,255,255,0.3); transition: all 0.3s ease; }
+    .btn:hover { background: rgba(255,255,255,0.3); transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+    .btn-primary { background: #ff6b6b; border-color: #ff6b6b; }
+    .btn-primary:hover { background: #ff5252; }
+    .section { padding: 80px 0; }
+    .section h2 { font-size: 2.5rem; margin-bottom: 2rem; text-align: center; color: #2c3e50; }
+    .about { background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+    .about-content { max-width: 800px; margin: 0 auto; text-align: center; }
+    .about p { font-size: 1.2rem; color: #555; line-height: 1.8; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px; }
+    .service-card { background: white; padding: 40px 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s ease; }
+    .service-card:hover { transform: translateY(-5px); }
+    .service-card h3 { font-size: 1.5rem; margin-bottom: 1rem; color: #2c3e50; }
+    .service-card p { color: #666; line-height: 1.6; }
+    .contact { background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%); color: white; text-align: center; }
+    .contact h2 { color: white; }
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-top: 50px; }
+    .contact-item { background: rgba(255,255,255,0.1); padding: 30px; border-radius: 15px; backdrop-filter: blur(10px); }
+    .contact-item h4 { font-size: 1.2rem; margin-bottom: 1rem; color: #ecf0f1; }
+    .contact-item a { color: #3498db; text-decoration: none; font-weight: 600; }
+    .contact-item a:hover { color: #2980b9; }
+    .footer { background: #1a252f; color: #bdc3c7; text-align: center; padding: 40px 20px; }
+    .footer p { margin-bottom: 10px; }
+    .footer a { color: #3498db; text-decoration: none; }
+    @media (max-width: 768px) { .section { padding: 60px 0; } .contact-grid, .services-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <h1>dasdasdas - Lezzetli Yemekler</h1>
+        <p>Taze malzemeler, özel tarifler, unutulmaz lezzetler</p>
+        <div>
+          <a href="tel:asdas" class="btn btn-primary">📞 asdas</a>
+          <a href="mailto:dasdasdas" class="btn">✉️ İletişim Kur</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <section class="section about">
+    <div class="container">
+      <div class="about-content">
+        <h2>Hakkımızda</h2>
+        <p>dasdasdas olarak, en taze malzemelerle hazırladığımız özel tariflerimizle sizlere unutulmaz lezzetler sunuyoruz. Deneyimli şeflerimiz ve sıcak atmosferimizle her ziyaretinizi özel kılıyoruz.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2>Hizmetlerimiz</h2>
+      <div class="services-grid">
+        
+          <div class="service-card">
+            <h3>Özel Menüler</h3>
+            <p>Şeflerimizin özel hazırladığı sezonluk menüler</p>
+          </div>
+        
+          <div class="service-card">
+            <h3>Catering Hizmeti</h3>
+            <p>Özel etkinlikleriniz için catering hizmeti</p>
+          </div>
+        
+          <div class="service-card">
+            <h3>Rezervasyon</h3>
+            <p>Kolay rezervasyon sistemi ile masa ayırtma</p>
+          </div>
+        
+      </div>
+    </div>
+  </section>
+  <section class="section contact">
+    <div class="container">
+      <h2>Hemen İletişime Geçin</h2>
+      <p style="font-size: 1.2rem; margin-bottom: 2rem;">Size nasıl yardımcı olabileceğimizi öğrenin</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <h4>📞 Telefon</h4>
+          <a href="tel:asdas">asdas</a>
+        </div>
+        <div class="contact-item">
+          <h4>✉️ E-posta</h4>
+          <a href="mailto:dasdasdas">dasdasdas</a>
+        </div>
+        
+        <div class="contact-item">
+          <h4>📍 Adres</h4>
+          <p>dasdasdas</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 dasdasdas. Tüm hakları saklıdır.</p>
+      <p><small><a href="https://webant.site" target="_blank">WebAnt ile oluşturuldu</a></small></p>
+    </div>
+  </footer>
+</body>
+</html>
